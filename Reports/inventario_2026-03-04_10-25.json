@@ -1,0 +1,126 @@
+{
+  "fechaExportacion": "2026-03-04 10:25:36",
+  "totalProductos": 8,
+  "productos": [
+    {
+      "id": 1,
+      "nombre": "Camiseta Estampada",
+      "descripcion": "Camiseta algod\u00F3n 100%",
+      "precio": 25000,
+      "stock": 50,
+      "categoria": "Ropa",
+      "activo": true,
+      "tipo": "F\u00EDsico",
+      "detalleExtra": {
+        "pesoKg": 0.3,
+        "proveedor": "TextilesCo",
+        "ubicacion": "Estante A-1"
+      }
+    },
+    {
+      "id": 2,
+      "nombre": "Taza Personalizada",
+      "descripcion": "Taza cer\u00E1mica 350ml",
+      "precio": 18000,
+      "stock": 30,
+      "categoria": "Hogar",
+      "activo": true,
+      "tipo": "F\u00EDsico",
+      "detalleExtra": {
+        "pesoKg": 0.4,
+        "proveedor": "CeramicStore",
+        "ubicacion": "Estante B-2"
+      }
+    },
+    {
+      "id": 3,
+      "nombre": "Bolsa de Tela",
+      "descripcion": "Bolsa ecol\u00F3gica reutilizable",
+      "precio": 12000,
+      "stock": 88,
+      "categoria": "Accesorios",
+      "activo": true,
+      "tipo": "F\u00EDsico",
+      "detalleExtra": {
+        "pesoKg": 0.2,
+        "proveedor": "EcoBags",
+        "ubicacion": "Estante A-3"
+      }
+    },
+    {
+      "id": 4,
+      "nombre": "Agenda 2025",
+      "descripcion": "Agenda de cuero sint\u00E9tico A5",
+      "precio": 35000,
+      "stock": 15,
+      "categoria": "Papeler\u00EDa",
+      "activo": true,
+      "tipo": "F\u00EDsico",
+      "detalleExtra": {
+        "pesoKg": 0.5,
+        "proveedor": "PaperWorld",
+        "ubicacion": "Estante C-1"
+      }
+    },
+    {
+      "id": 5,
+      "nombre": "Curso Emprendimiento",
+      "descripcion": "Video curso 8 horas",
+      "precio": 79000,
+      "stock": 999,
+      "categoria": "Cursos",
+      "activo": false,
+      "tipo": "Digital",
+      "detalleExtra": {
+        "urlDescarga": "https://cursos.ejemplo.com/emp01",
+        "formatoArchivo": "MP4",
+        "stockIlimitado": true
+      }
+    },
+    {
+      "id": 6,
+      "nombre": "Lapiz",
+      "descripcion": "copiar",
+      "precio": 1500,
+      "stock": 501,
+      "categoria": "estudiantil",
+      "activo": false,
+      "tipo": "F\u00EDsico",
+      "detalleExtra": {
+        "pesoKg": 25,
+        "proveedor": "Bello",
+        "ubicacion": "Antioquia"
+      }
+    },
+    {
+      "id": 7,
+      "nombre": "Audifonos",
+      "descripcion": "Parlante",
+      "precio": 85000,
+      "stock": 1,
+      "categoria": "Musica",
+      "activo": true,
+      "tipo": "F\u00EDsico",
+      "detalleExtra": {
+        "pesoKg": 0.5,
+        "proveedor": "GFP",
+        "ubicacion": "Bello"
+      }
+    },
+    {
+      "id": 8,
+      "nombre": "Borrador",
+      "descripcion": "util",
+      "precio": 500,
+      "stock": 200,
+      "categoria": "estudiantil",
+      "activo": true,
+      "tipo": "F\u00EDsico",
+      "detalleExtra": {
+        "pesoKg": 0.005,
+        "proveedor": "Papeleria",
+        "ubicacion": "Bello"
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+C:\Users\SENA.DESKTOP-BMPOLTR\Desktop\MiniEmprendimiento\bin\Debug\net8.0\MiniEmprendimiento.exe
+C:\Users\SENA.DESKTOP-BMPOLTR\Desktop\MiniEmprendimiento\bin\Debug\net8.0\MiniEmprendimiento.deps.json
+C:\Users\SENA.DESKTOP-BMPOLTR\Desktop\MiniEmprendimiento\bin\Debug\net8.0\MiniEmprendimiento.runtimeconfig.json
+C:\Users\SENA.DESKTOP-BMPOLTR\Desktop\MiniEmprendimiento\bin\Debug\net8.0\MiniEmprendimiento.dll
+C:\Users\SENA.DESKTOP-BMPOLTR\Desktop\MiniEmprendimiento\bin\Debug\net8.0\MiniEmprendimiento.pdb
+C:\Users\SENA.DESKTOP-BMPOLTR\Desktop\MiniEmprendimiento\obj\Debug\net8.0\MiniEmprendimiento.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\SENA.DESKTOP-BMPOLTR\Desktop\MiniEmprendimiento\obj\Debug\net8.0\MiniEmprendimiento.AssemblyInfoInputs.cache
+C:\Users\SENA.DESKTOP-BMPOLTR\Desktop\MiniEmprendimiento\obj\Debug\net8.0\MiniEmprendimiento.AssemblyInfo.cs
+C:\Users\SENA.DESKTOP-BMPOLTR\Desktop\MiniEmprendimiento\obj\Debug\net8.0\MiniEmprendimiento.csproj.CoreCompileInputs.cache
+C:\Users\SENA.DESKTOP-BMPOLTR\Desktop\MiniEmprendimiento\obj\Debug\net8.0\MiniEmprendimiento.sourcelink.json
+C:\Users\SENA.DESKTOP-BMPOLTR\Desktop\MiniEmprendimiento\obj\Debug\net8.0\MiniEmprendimiento.dll
+C:\Users\SENA.DESKTOP-BMPOLTR\Desktop\MiniEmprendimiento\obj\Debug\net8.0\refint\MiniEmprendimiento.dll
+C:\Users\SENA.DESKTOP-BMPOLTR\Desktop\MiniEmprendimiento\obj\Debug\net8.0\MiniEmprendimiento.pdb
+C:\Users\SENA.DESKTOP-BMPOLTR\Desktop\MiniEmprendimiento\obj\Debug\net8.0\MiniEmprendimiento.genruntimeconfig.cache
+C:\Users\SENA.DESKTOP-BMPOLTR\Desktop\MiniEmprendimiento\obj\Debug\net8.0\ref\MiniEmprendimiento.dll

@@ -1,0 +1,47 @@
+{
+  "metadatos": {
+    "fechaGeneracion": "2025-07-10 18:30:45",
+    "version": "1.0",
+    "sistema": "InventarioApp"
+  },
+  "cierreDiario": {
+    "fecha": "2025-07-10",
+    "totalTransacciones": 8,
+    "resumenFinanciero": {
+      "totalBruto": 412000.00,
+      "totalDescuentos": 24500.00,
+      "totalNeto": 387500.00
+    },
+    "top3MasVendidos": [
+      {
+        "productoId": 1,
+        "nombre": "Camiseta Estampada",
+        "unidadesVendidas": 12,
+        "totalGenerado": 270000.00
+      },
+      {
+        "productoId": 3,
+        "nombre": "Bolsa de Tela",
+        "unidadesVendidas": 8,
+        "totalGenerado": 88000.00
+      },
+      {
+        "productoId": 2,
+        "nombre": "Taza Personalizada",
+        "unidadesVendidas": 3,
+        "totalGenerado": 49500.00
+      }
+    ],
+    "productosStockBajo": [
+      "Agenda 2025 (Stock: 2)",
+      "Taza Personalizada (Stock: 4)"
+    ],
+    "umbralStockBajo": 5,
+    "ventasPorCategoria": {
+      "Ropa": 270000.00,
+      "Accesorios": 88000.00,
+      "Hogar": 49500.00,
+      "Papelería": 35000.00
+    }
+  }
+}
